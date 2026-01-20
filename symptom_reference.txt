@@ -1,0 +1,61 @@
+VALID SYMPTOM NAMES FOR MEDICINE RECOMMENDATION SYSTEM
+=======================================================
+
+Use these exact symptom names (case-sensitive) when entering symptoms:
+
+Common Symptoms:
+- itching
+- skin_rash
+- cough (not "coughing")
+- high_fever
+- headache
+- stomach_pain
+- joint_pain
+- fatigue
+- vomiting
+- nausea
+- dizziness
+- chest_pain
+- back_pain
+- neck_pain
+- muscle_pain
+- weight_loss
+- weight_gain
+- continuous_sneezing
+- chills
+- sweating
+- breathlessness
+
+Digestive Issues:
+- abdominal_pain
+- constipation
+- diarrhoea
+- indigestion
+- acidity
+- loss_of_appetite
+
+Respiratory:
+- cough
+- breathlessness
+- congestion
+- runny_nose
+- throat_irritation
+- phlegm
+
+Skin Related:
+- itching
+- skin_rash
+- yellowish_skin
+- skin_peeling
+- blister
+- blackheads
+- pus_filled_pimples
+
+Neurological:
+- headache
+- dizziness
+- weakness_in_limbs
+- loss_of_balance
+- spinning_movements
+
+Note: Enter symptoms separated by commas, e.g., "itching,skin_rash,cough"
